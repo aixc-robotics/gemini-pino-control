@@ -57,7 +57,7 @@ python scripts/run_simulation.py --task peg_in_slot --model_path checkpoints/pin
 ## Artifact Availability
 
 **Companion Materials:**
-- **Model Artifacts**: Pre-trained PINO checkpoints available at [zenodo.org/communities/gemini-pino-models](https://zenodo.org/communities/gemini-pino-models/)
+- **Model Artifacts**: Pre-trained PINO checkpoints available at [zenodo.org/records/17215534](https://zenodo.org/records/17215534)
 - **Prompt Library**: Complete Gemini Robotics-ER 1.5 prompts at [osf.io/p8yxe](https://osf.io/p8yxe/)
 
 ## Citation
